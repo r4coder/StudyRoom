@@ -1,4 +1,4 @@
-# Studyroom
+# StudyRoom
 
 Studyroom is a lightweight study planner for students who want to organize assignments, revision, and practice in one place. Add a task with a subject and due date, plan your day or week, and see how much you’ve completed.
 
