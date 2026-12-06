@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Studyroom | Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><div class="wrap top"><a class="brand" href="index.html"><span aria-hidden="true">✳</span> studyroom.</a><time id="today-label"></time></div></header>
+  <main class="wrap">
+    <section class="hero">
+      <div><p class="eyebrow">YOUR STUDY PLANNER</p><h1>Make time<br>to learn.</h1><p>Plan your sessions and keep track of what you’ve finished.</p></div>
+      <div class="illustration" aria-hidden="true"><div class="notebook"><span>✳</span><i></i><i></i><i></i></div><div class="pencil"></div></div>
+    </section>
+
+    <div class="workspace">
+      <section class="panel schedule" aria-labelledby="schedule-title">
+        <div class="panel-head">
+          <div><h2 id="schedule-title">Schedule</h2><p id="period-label"></p></div>
+          <div class="tabs" aria-label="Schedule period">
+            <button id="day-view" type="button" aria-pressed="true">Day</button>
+            <button id="week-view" type="button" aria-pressed="false">Week</button>
+          </div>
+        </div>
+        <div class="filters"><label for="schedule-date">Date <input id="schedule-date" type="date"></label>
+          <label for="subject-filter">Subject <select id="subject-filter"><option value="">All subjects</option><option>Mathematics</option><option>Science</option><option>English</option><option>Computer Science</option><option>Other</option></select></label></div>
+        <ul id="task-list" class="tasks"></ul>
+        <p id="empty-message" class="empty" hidden>No tasks for this view. Add a study task or adjust the filters.</p>
+      </section>
+
+      <aside class="side">
+        <section class="panel progress-panel"><h2>Study progress</h2><p id="progress-label">0 of 0 tasks complete</p><progress id="progress-bar" aria-label="Completion for tasks in view" max="100" value="0"></progress></section>
+        <section class="panel form-panel"><h2 id="form-heading">Add a task</h2>
+          <form id="task-form">
+            <label for="task-title">Task <input id="task-title" required maxlength="70" placeholder="e.g. Review chapter 3"></label>
+            <label for="task-subject">Subject <select id="task-subject" required><option>Mathematics</option><option>Science</option><option>English</option><option>Computer Science</option><option>Other</option></select></label>
+            <label for="task-date">Due date <input id="task-date" type="date" required></label>
+            <div class="form-actions"><button class="primary" id="save-task">Add task</button><button id="cancel-edit" type="button" hidden>Cancel</button></div>
+            <p id="form-message" role="status"></p>
+          </form>
+        </section>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
